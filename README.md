@@ -2,7 +2,7 @@
 
 Building ultra-fast, lightweight native Windows 11 utilities in C# / .NET.
 
-[portfolio.silasnet.win](https://portfolio.silasnet.win/)
+[silasnet.win](https://silasnet.win/)
 
 ---
 
