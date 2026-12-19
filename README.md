@@ -19,6 +19,12 @@ CrispSuite and SonaBar: native Windows tools that stay in the tray and out of th
 
 <sub>The CrispSuite apps idle at ~17–25 MB. SonaBar runs local models, so memory depends on the selected model.</sub>
 
+## More tools
+
+- [CrispCalc](https://github.com/silasnetwin/CrispCalc) – ultra-lightweight native Windows 11 calculator replacement
+- [CrispLauncher](https://github.com/silasnetwin/CrispLauncher) – fast Windows 11 game & app launcher
+- [Klang](https://github.com/silasnetwin/Klang-WPF) – AI voice-to-text & smart dictation for Windows
+
 ## Stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&labelColor=181717)
